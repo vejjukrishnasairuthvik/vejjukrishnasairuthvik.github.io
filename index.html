@@ -47,8 +47,11 @@ h2 { font-size: 23px; font-weight: 650; margin-bottom: 8px; }
 .num { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 50%; background: #eaf4ee; color: #0d3d33; font-weight: 650; font-size: 14px; margin-bottom: 12px; }
 
 .price { display: grid; grid-template-columns: 1fr; gap: 14px; }
+a.plan { display: block; text-decoration: none; color: inherit; transition: border-color .15s ease, box-shadow .15s ease; }
+a.plan:hover, a.plan:focus-visible { border-color: #0d3d33; box-shadow: 0 2px 14px rgba(13,61,51,.10); outline: none; }
+.plan-btn { margin-top: 18px; width: 100%; min-height: 56px; font-size: 16.5px; }
+.plan-hint { display: block; margin-top: 8px; font-size: 13px; color: #6f7d78; text-align: center; }
 .plan { background: #ffffff; border: 1px solid #e3e0d8; border-radius: 18px; padding: 24px 20px; }
-.plan-main { border: 2px solid #0d3d33; }
 .plan h3 { font-size: 15px; text-transform: uppercase; letter-spacing: 0.12em; color: #6f7d78; font-weight: 650; }
 .amount { font-size: 34px; font-weight: 650; letter-spacing: -0.03em; margin: 6px 0 10px; }
 .amount small { font-size: 14px; font-weight: 400; color: #6f7d78; letter-spacing: 0; }
@@ -159,7 +162,7 @@ footer p + p { margin-top: 4px; font-size: 12px; color: #93a79d; }
     <h2>Two options</h2>
     <p class="lead">Both include the same design work and the same care on a phone. The only difference is how much there is to say.</p>
     <div class="price">
-      <div class="plan plan-main">
+      <a class="plan" href="https://wa.me/917989110489?text=Hi%2C%20I%20saw%20your%20site%20and%20want%20the%20single%20page%20option%20at%20Rs%2015%2C000%20for%20my%20business" target="_blank" rel="noreferrer">
         <h3>Single page</h3>
         <div class="amount">₹15,000 <small>one time</small></div>
         <p>One page covering what you do, who you are, your hours, a map link and how to reach you. Right for a clinic, a salon or a single-counter shop.</p>
@@ -170,8 +173,10 @@ footer p + p { margin-top: 4px; font-size: 12px; color: #93a79d; }
           <li>One revision round</li>
           <li>Live in 2 to 4 days</li>
         </ul>
-      </div>
-      <div class="plan">
+        <span class="btn btn-wa plan-btn">Choose single page</span>
+        <span class="plan-hint">Opens WhatsApp with this option filled in</span>
+      </a>
+      <a class="plan" href="https://wa.me/917989110489?text=Hi%2C%20I%20saw%20your%20site%20and%20want%20the%20multi-page%20option%20at%20Rs%2025%2C000%20for%20my%20business" target="_blank" rel="noreferrer">
         <h3>Multi-page</h3>
         <div class="amount">₹25,000 <small>one time</small></div>
         <p>The same standard across as many pages as the work needs. We agree the list of pages in writing before I start, so there are no surprises later.</p>
@@ -182,7 +187,9 @@ footer p + p { margin-top: 4px; font-size: 12px; color: #93a79d; }
           <li>One revision round</li>
           <li>Live in 2 to 4 days</li>
         </ul>
-      </div>
+        <span class="btn btn-wa plan-btn">Choose multi-page</span>
+        <span class="plan-hint">Opens WhatsApp with this option filled in</span>
+      </a>
     </div>
     <p class="note">Hosting is free. A domain is optional: about ₹1,000 a year, paid by you directly to the registrar, registered in your name.</p>
   </div>
